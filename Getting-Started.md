@@ -1,3 +1,15 @@
+## ⚠️ **WARNING!** Discord does not allow Automated User Accounts (Self-Bots/User-Bots)
+
+[Read more in Discord Trust & Safety Team's Official Statement...](https://support.discordapp.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots-)
+
+While this project works for user logins, I do not reccomend it as you risk account termination. If you can, [use a proper Discord Bot user for this program.](https://discord.com/developers/applications)
+
+> _NOTE: This only applies to real User Accounts, not Bot users. This program currently works for either._
+
+Now that that's out of the way...
+
+---
+
 _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step)_
 
 Depending on your purpose for this program, there are various ways you can run it.
