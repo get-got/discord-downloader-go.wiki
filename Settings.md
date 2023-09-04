@@ -10,7 +10,37 @@
 
 If you are using `.json`/`.jsonc`, the bot will convert to YAML and store in `cache/settings.yaml` upon launch, for help with conversion if you wish to use YAML. Alternatively, if you are using `.yaml`, the bot will convert to JSON and store in `cache/settings.json` upon launch, for help with conversion if you wish to use JSON.
 
-## All Available Settings with Default Values
+## All Settings
+
+### Important Notes
+
+Almost all settings are optional. If you remove or omit lines from your settings, they will just assume default values.
+
+Most settings that pertain to sources (channels, servers, etc) will have 2 variants; 1 global default setting (which you can modify in the main section, otherwise default values will be used) and 1 source-specific setting that you can use to selectively override the global default setting.
+
+`Example:` The bot will do emoji reactions when downloads succeed on channels "a" and "c" but NOT on channel "b".
+```json
+{
+    "reactWhenDownloaded": true,
+    "channels": [
+        {
+            "channel": "a",
+            "destination": "a"
+        },
+        {
+            "channel": "b",
+            "destination": "b",
+            "reactWhenDownloaded": false
+        },
+        {
+            "channel": "c",
+            "destination": "c"
+        }
+    ]
+}
+```
+
+### All Available Settings + Default Values
 
 ```json
 {
