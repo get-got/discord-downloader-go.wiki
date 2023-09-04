@@ -362,6 +362,8 @@ Applies to `presenceLabel`, `presenceDetails`, `presenceState`, `filenameFormat`
 
 ### filenameFormat Data Keys
 
+Also accepts Generic Data Keys above.
+
 Applies only to `filenameFormat` (default `"{{date}} {{file}}"`).
 
 | Key | Value |
@@ -388,6 +390,8 @@ Applies only to `filenameFormat` (default `"{{date}} {{file}}"`).
 | `{{shortID}}` | Randomly generated short ID |
 
 ### sendFileCaption Data Keys
+
+Also accepts Generic Data Keys above.
 
 Applies only to `sendFileCaption` (none by default) for use with `sendFileToChannel`/`sendFileToChannels`.
 
