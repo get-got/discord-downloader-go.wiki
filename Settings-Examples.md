@@ -195,6 +195,314 @@ Assigning one configuration to multiple channels, categories, servers, and/or us
 }
 ```
 
+### EXAMPLE: My Personal Genuine Bot
+
+```json
+{
+    "_constants": {
+        "__token": "MY_DISCORD_TOKEN_HERE",
+        "__instagram_username": "MY_IG_BURNER_USERNAME_HERE",
+        "__instagram_password": "MY_IG_BURNER_PASSWORD_HERE",
+        "__twitter_username": "MY_TWITTER_BURNER_USERNAME_HERE",
+        "__twitter_password": "MY_TWITTER_BURNER_PASSWORD_HERE",
+        "__flickr_api_key": "MY_FLICKR_API_KEY_HERE",
+
+        //---
+        
+        "__USER_ME": "MY_DISCORD_USER_ID_HERE",
+
+        //---
+        
+        "__CHANNEL_P_DDG_ADMIN": "MY_PERSONAL_DDG_ADMIN_CHANNEL_ID",
+
+        //---
+
+        "__SERVER_OLD_SERVER": "111111111111111111111111",
+
+        "__CHANNEL_OLD_SERVER_GEN": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_MEMES": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_VIDEOS": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_INTERESTING": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_NEWS": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_NSFW": "111111111111111111111111",
+
+        "__CHANNEL_OLD_SERVER_GAME_SCREENSHOTS": "111111111111111111111111",
+
+        "__CHANNEL_OLD_SERVER_PINS": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_PLANNING": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_UPLOADS": "111111111111111111111111",
+        "__CHANNEL_OLD_SERVER_ARCHIVE": "111111111111111111111111",
+
+        //---
+
+        "__SERVER_FRIENDS": "111111111111111111111111",
+
+        "__CHANNEL_FRIENDS_GEN": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_MEMES": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_TIKTOK": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_VIDEOS": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_INTERESTING": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_NEWS": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_NSFW": "111111111111111111111111",
+
+        "__CHANNEL_FRIENDS_PINS": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_PLANNING": "111111111111111111111111",
+        "__CHANNEL_FRIENDS_UPLOADS": "111111111111111111111111",
+
+        //---
+
+        "__SERVER_OTHER_FRIENDS": "111111111111111111111111",
+
+        "__CHANNEL_OTHER_FRIENDS_GEN": "111111111111111111111111",
+        "__CHANNEL_OTHER_FRIENDS_MEMES": "111111111111111111111111",
+        "__CHANNEL_OTHER_FRIENDS_QUOTES": "111111111111111111111111",
+
+        "-------": "----------"
+
+    },
+
+    "credentials": {
+        "token": "__token",
+        "instagramUsername": "__instagram_username",
+        "instagramPassword": "__instagram_password",
+        "twitterUsername": "__twitter_username",
+        "twitterPassword": "__twitter_password",
+        "flickrApiKey": "__flickr_api_key"
+    },
+    
+    "admins": [ "__USER_ME" ],
+    "adminChannels": [
+        {
+            "channel": "__CHANNEL_P_DDG_ADMIN",
+            "logStatus": true,
+            "logErrors": true
+        }
+    ],
+
+    "overwriteTwitterPath": "/home/bots/shared/twitter_cookies.json",
+    "overwriteInstagramPath": "/home/bots/shared/instagram_cookies.json",
+
+    "githubUpdateChecking": false,
+    "exitOnBadConnection": false,
+
+    "debug": true,
+
+    "downloadRetryMax": 3,
+    "downloadTimeout": 30,
+
+    "commandPrefix": "ddg ",
+    "autoHistory": false,
+
+    "reactWhenDownloaded": true,
+    "reactWhenDownloadedHistory": true,
+
+    "channels": [
+        {
+            "channels": [
+                "__CHANNEL_OLD_SERVER_GEN",
+                "__CHANNEL_FRIENDS_GEN",
+                "__CHANNEL_OTHER_FRIENDS_GEN"
+            ],
+            "destination": "/var/www/html/files/ddg/gen",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": false,
+
+            "divideByServer": true,
+            "divideByChannel": true,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": false,
+            "saveOtherFiles": false
+        },
+        {
+            "channels": [
+                "__CHANNEL_OLD_SERVER_MEMES",
+                "__CHANNEL_FRIENDS_MEMES"
+            ],
+            "destination": "/var/www/html/files/ddg/memes",
+            "enabled": true,
+            "allowCommands": true,
+            "sendErrorMessages": true,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": true,
+
+            "divideByServer": true,
+            "divideByChannel": false,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": false,
+            "saveOtherFiles": true
+        },
+        {
+            "channels": [
+                "__CHANNEL_OTHER_FRIENDS_MEMES"
+            ],
+            "destination": "/var/www/html/files/ddg/memes",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": false,
+
+            "divideByServer": true,
+            "divideByChannel": false,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": false,
+            "saveOtherFiles": true
+        },
+        {
+            "channels": [
+                "__CHANNEL_OLD_SERVER_VIDEOS",
+                "__CHANNEL_FRIENDS_VIDEOS"
+            ],
+            "destination": "/var/www/html/files/ddg/videos",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": false,
+
+            "divideByServer": true,
+            "divideByChannel": true,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": true,
+            "saveOtherFiles": true
+        },
+        {
+            "channels": [
+                "__CHANNEL_OLD_SERVER_INTERESTING",
+                "__CHANNEL_FRIENDS_INTERESTING"
+            ],
+            "destination": "/var/www/html/files/ddg/interesting",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": false,
+
+            "divideByServer": true,
+            "divideByChannel": true,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": false,
+            "saveOtherFiles": false
+        },
+        {
+            "channels": [
+                "__CHANNEL_OLD_SERVER_NEWS",
+                "__CHANNEL_FRIENDS_NEWS"
+            ],
+            "destination": "/var/www/html/files/ddg/news",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": false,
+
+            "divideByServer": true,
+            "divideByChannel": true,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": false,
+            "saveOtherFiles": false
+        },
+        {
+            "channels": [ "__CHANNEL_OLD_SERVER_NSFW", "__CHANNEL_FRIENDS_NSFW" ],
+            "destination": "/var/www/html/files/ddg/nsfw",
+            "enabled": true,
+            "allowCommands": true,
+            "sendErrorMessages": true,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": true,
+
+            "divideByServer": true,
+            "divideByChannel": false,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": false,
+            "saveOtherFiles": false
+        },
+        {
+            "channels": [
+                "__CHANNEL_OLD_SERVER_PINS",
+                "__CHANNEL_OLD_SERVER_PLANNING",
+                "__CHANNEL_OLD_SERVER_UPLOADS",
+                "__CHANNEL_OLD_SERVER_ARCHIVE",
+                "__CHANNEL_FRIENDS_PINS",
+                "__CHANNEL_FRIENDS_PLANNING",
+                "__CHANNEL_FRIENDS_UPLOADS"
+            ],
+            "destination": "/var/www/html/files/ddg/pins",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": true,
+            "reactWhenDownloaded": false,
+
+            "divideByServer": true,
+            "divideByChannel": true,
+            "divideByUser": false,
+            "divideByType": false,
+
+            "saveImages": true,
+            "saveVideos": true,
+            "saveAudioFiles": true,
+            "saveTextFiles": true,
+            "saveOtherFiles": true
+        }
+    ]
+}
+```
+
 ### EXAMPLE: YAML
 
 ```yaml
