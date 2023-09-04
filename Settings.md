@@ -1,3 +1,5 @@
+**IF YOU ARE NOT USING `.JSONC` MAKE SURE YOU REMOVE ANY `//` COMMENTS IN THIS DOCUMENTATION.**
+
 ## Important Notes
 * Settings are supported in `.JSON`, `.JSONC` (JSON with comment support; // /* */), and `.YAML`.
 * Settings are case sensitive (follow the same capitalization as this documentation).
