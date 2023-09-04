@@ -112,6 +112,8 @@ Intended for a user account (selfbot) you can stealthily use to scrape public se
 
 ### EXAMPLE: Binding to Categories, Servers, Users
 
+Having the bot listen to categories, servers, or users instead of (or alongside) channels.
+
 ```json
 {
     "credentials": {
@@ -144,7 +146,7 @@ Intended for a user account (selfbot) you can stealthily use to scrape public se
 }
 ```
 
-### EXAMPLE: Multi-Channel / Multi-Category / Multi-Server / Multi-User 
+### EXAMPLE: Multi-Channel, Multi-Category, Multi-Server, Multi-User 
 
 Assigning one configuration to multiple channels, categories, servers, and/or users.
 
