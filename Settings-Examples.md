@@ -197,6 +197,8 @@ Assigning one configuration to multiple channels, categories, servers, and/or us
 
 ### EXAMPLE: My Personal Genuine Bot
 
+A modified version of my personal live instance for servers with friends using a genuine Discord bot application.
+
 ```json
 {
     "_constants": {
@@ -498,6 +500,111 @@ Assigning one configuration to multiple channels, categories, servers, and/or us
             "saveAudioFiles": true,
             "saveTextFiles": true,
             "saveOtherFiles": true
+        }
+    ]
+}
+```
+
+### EXAMPLE: My Personal Selfbot (User Account)
+
+A modified version of my personal live instance for scraping public servers using a Discord user account (selfbot).
+
+```json
+{
+    "_constants": {
+        "__token": "MY_SELFBOT_TOKEN",
+        "__flickr_api_key": "MY_FLICKR_API_KEY",
+        
+        //---
+
+        "__USER_ME": "MY_DISCORD_USER_ID",
+        
+        //---
+
+        "__CHANNEL_P_DDG_UBADMIN": "MY_DISCORD_ADMIN_CHANNEL_FOR_COMMANDS",
+
+        //---
+
+        "__CHANNEL_MEMESERVER1_MEMES": "1111111111111111111",
+
+        //---
+
+        "__CHANNEL_MEMESERVER2_MEMES": "1111111111111111111",
+        "__CHANNEL_MEMESERVER2_NSFW_MEMES": "1111111111111111111",
+
+        //---
+
+        "__CHANNEL_MEMESERVER3_SHITPOSTING": "1111111111111111111",
+
+        //---
+        
+        "__CHANNEL_MEMESERVER4_MEMES": "1111111111111111111",
+        "__CHANNEL_MEMESERVER4_NSFW_MEMES": "1111111111111111111",
+
+        //---
+        "-------": "----------"
+    },
+
+    "credentials": {
+        "token": "__token",
+        "flickrApiKey": "__flickr_api_key"
+    },
+    "admins": [ "__USER_ME" ],
+    "adminChannels": [
+        {
+            "channel": "__CHANNEL_P_DDG_UBADMIN"
+        }
+    ],
+    "overwriteTwitterPath": "/home/bots/shared/twitter_cookies.json",
+    "overwriteInstagramPath": "/home/bots/shared/instagram_cookies.json",
+    "debug": true,
+    "allowSkipping": true,
+    "scanOwnMessages": false,
+    "autoHistory": true,
+    "githubUpdateChecking": false,
+    "presenceEnabled": false,
+    "exitOnBadConnection": false,
+    "presenceStatus": "invisible",
+    "channels": [
+        {
+            "channels": [
+                "__CHANNEL_MEMESERVER1_MEMES",
+                "__CHANNEL_MEMESERVER2_MEMES",
+                "__CHANNEL_MEMESERVER3_SHITPOSTING",
+                "__CHANNEL_MEMESERVER4_MEMES"
+             ],
+            "destination": "/var/www/html/files/ddg/memes",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": false,
+            "reactWhenDownloaded": false,
+            
+            "divideByServer": true,
+            "divideByChannel": false,
+            "divideByUser": false,
+            "divideByType": false
+        },
+        {
+            "channels": [
+                "__CHANNEL_MEMESERVER2_NSFW_MEMES",
+                "__CHANNEL_MEMESERVER4_NSFW_MEMES"
+             ],
+            "destination": "/var/www/html/files/ddg/nsfw",
+            "enabled": true,
+            "allowCommands": false,
+            "sendErrorMessages": false,
+            "scanEdits": true,
+
+            "presenceEnabled": false,
+            "reactWhenDownloaded": false,
+            
+            "divideByServer": true,
+            "divideByChannel": false,
+            "divideByUser": false,
+            "divideByType": false
         }
     ]
 }
