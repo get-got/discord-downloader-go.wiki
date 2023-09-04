@@ -1,7 +1,7 @@
 **IF YOU ARE NOT USING `.JSONC` MAKE SURE YOU REMOVE ANY `//` COMMENTS IN THIS DOCUMENTATION.**
 
 ## Important Notes
-* Settings are supported in `.JSON`, `.JSONC` (JSON with comment support; // /* */), and `.YAML`.
+* Settings are supported in `.JSON`, `.JSONC` (JSON with comment support; `// /* */`), and `.YAML`.
 * Settings are case sensitive (follow the same capitalization as this documentation).
 * If using JSON/JSONC, do not leave trailing commas, this will throw errors (Commas after the last item in a section/group).
 * The bot will look for a file named `settings` that matches `.json`/`.jsonc`/`.yaml`, this can be overrode by passing an argument with the executable. Example in Windows CMD: `discord-downloader-go.exe otherSettings` will look for `otherSettings.json`/`otherSettings.jsonc`/`otherSettings.yaml`.
