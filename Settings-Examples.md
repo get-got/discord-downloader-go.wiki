@@ -192,3 +192,84 @@ Assigning one configuration to multiple channels, categories, servers, and/or us
     ]
 }
 ```
+
+### EXAMPLE: YAML
+
+```yaml
+credentials:
+    token: REPLACE_WITH_YOUR_TOKEN_OR_DELETE_LINE
+    email: REPLACE_WITH_YOUR_EMAIL_OR_DELETE_LINE
+    password: REPLACE_WITH_YOUR_PASSWORD_OR_DELETE_LINE
+admins:
+    - "YOUR_DISCORD_USER_ID"
+adminChannels:
+    - channel: "DISCORD_ID_FOR_CHANNEL_FOR_COMMANDS"
+      logProgram: false
+      logStatus: true
+      logErrors: true
+      unlockCommands: false
+logOutput: log.txt
+logIndent: true
+processLimit: 32
+debug: true
+backupDatabaseOnStart: false
+watchSettings: false
+settingsOutput: true
+messageOutput: true
+messageOutputHistory: false
+discordLogLevel: 0
+discordTimeout: 180
+downloadTimeout: 60
+downloadRetryMax: 2
+exitOnBadConnection: false
+githubUpdateChecking: true
+commandPrefix: 'ddg '
+commandTagging: true
+scanOwnMessages: false
+allowGeneralCommands: true
+historyManagerRate: 5
+checkupRate: 30
+connectionCheckRate: 5
+presenceRefreshRate: 3
+save: true
+allowCommands: true
+scanEdits: true
+ignoreBots: true
+sendErrorMessages: false
+filenameDateFormat: 2006-01-02_15-04-05
+filenameFormat: '{{date}} {{file}}'
+reactWhenDownloaded: false
+reactWhenDownloadedHistory: false
+historyMaxJobs: 3
+sendHistoryStatus: true
+divideByYear: false
+divideByMonth: false
+divideByDay: false
+divideByHour: false
+divideByServer: false
+divideByChannel: false
+divideByUser: false
+divideByType: true
+divideFoldersUseID: false
+saveImages: true
+saveVideos: true
+saveAudioFiles: true
+saveTextFiles: false
+saveOtherFiles: false
+savePossibleDuplicates: false
+filters:
+    blockedExtensions:
+        - .htm
+        - .html
+        - .php
+        - .exe
+        - .dll
+        - .bin
+        - .cmd
+        - .sh
+        - .py
+        - .jar
+channels:
+    - channel: "TEST_CHANNEL_ID"
+      destination: ddg-test
+```
