@@ -12,7 +12,7 @@ Now that that's out of the way...
 
 ---
 
-### How to Run
+## How to Run
 
 Depending on your purpose for this program, there are various ways you can run it.
 
@@ -34,9 +34,15 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 - [Ensure you follow proper JSON syntax to avoid any unexpected errors.](https://www.w3schools.com/js/js_json_syntax.asp)
 - [Having issues? Try this JSON Validator to ensure it's correctly formatted.](https://jsonformatter.curiousconcept.com/)
 
+---
+
+## Tutorial Video (v1.6.3; Jan 2022)
+
 [![Tutorial Video](http://img.youtube.com/vi/06UUXDQ80f8/0.jpg)](http://www.youtube.com/watch?v=06UUXDQ80f8)
 
-### Getting Started Step-by-Step
+---
+
+## Getting Started Step-by-Step
 
 1. Download & put executable within it's own folder.
 2. Configure Main Settings (or run once to have settings generated). [_(SEE BELOW)_](#-list-of-settings)
@@ -46,7 +52,7 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 6. Put your desired Discord Channel IDs into th6e `"channels"` section. [_(SEE BELOW)_](#-list-of-settings)
    - I know it can be confusing if you don't have experience with programming or JSON in general, but this was the ideal setup for extensive configuration like this. Just be careful with comma & quote placement and you should be fine. [See examples below for help.](#-settings-examples)
 
-### Bot Login Credentials
+## Finding Login Credentials
 
 - If using a **Bot Application,** enter the token into the `"token"` setting. Remove the lines for `"username"` and `"password"` or leave blank (`""`). **To create a Bot User,** go to [discord.com/developers/applications](https://discord.com/developers/applications) and create a `New Application`. Once created, go to `Bot` and create. The token can be found on the `Bot` page. To invite to your server(s), go to `OAuth2` and check `"bot"`, copy the url, paste into browser and follow prompts for adding to server(s).
 - If using a **User Account (Self-Bot) WITHOUT 2FA (2-Factor Authentication),** fill out the `"username"` and `"password"` settings. Remove the line for `"token"` or leave blank (`""`).
@@ -54,21 +60,21 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 
 <img src="https://i.imgur.com/2BdaJSH.png"> <img src="https://i.imgur.com/i9DItcH.png">
 
-### Permissions in Discord
+## Setting Up Permissions in Discord
 
 - In order to perform basic downloading functions, the bot will need `Read Message` permissions in the server(s) of your designated channel(s).
 - In order to respond to commands, the bot will need `Send Message` permissions in the server(s) of your designated channel(s). If executing commands via an Admin Channel, the bot will only need `Send Message` permissions for that channel, and that permission will not be required for the source channel.
 - In order to process history commands, the bot will need `Read Message History` permissions in the server(s) of your designated channel(s).
 
-#### Bot Intents for Discord Application Bots
+### Bot Intents for Discord Application Bots
 
-##### NECESSARY IF USING A GENUINE DISCORD APPLICATION
+### NECESSARY FOR GENUINE DISCORD BOTS!!!
 
 - Go to the Discord Application management page, choose your application, go to the `Bot` category, and ensure `Message Content Intent` is enabled.
 
 <img src="https://i.imgur.com/2GcyA2B.png"/>
 
-### How to Find Discord IDs
+## How to Find Discord IDs
 
 **ENABLE DISCORD DEVELOPER MODE** - _Discord User Settings > App Settings > Advanced > Developer Mode_
 
