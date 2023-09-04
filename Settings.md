@@ -360,7 +360,7 @@ Applies to `presenceLabel`, `presenceDetails`, `presenceState`, `filenameFormat`
 | `{{timeNowMid24}}` | Current time; Format: "15:04 MST 2/1/2006" |
 | `{{timeNowLong24}}` | Current time; Format: "15:04:05 MST - 2 January, 2006" |
 
-### Downloaded File Data Keys
+### filenameFormat Data Keys
 
 Applies only to `filenameFormat` (default `"{{date}} {{file}}"`).
 
@@ -387,7 +387,7 @@ Applies only to `filenameFormat` (default `"{{date}} {{file}}"`).
 | `{{nanoID}}` | Randomly generated tiny ID |
 | `{{shortID}}` | Randomly generated short ID |
 
-### Send File to Channel(s) Data Keys
+### sendFileCaption Data Keys
 
 Applies only to `sendFileCaption` (none by default) for use with `sendFileToChannel`/`sendFileToChannels`.
 
