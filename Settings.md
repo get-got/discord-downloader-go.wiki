@@ -319,9 +319,39 @@ If you are using `.json`/`.jsonc`, the bot will convert to YAML and store in `ca
 }
 ```
 
+## Data Keys
 
+Some settings support an internal system that replaces specific keys with data.
 
-
-
-
-
+| Key | Value |
+| --- | --- |
+| `{{dgVersion}}` | Discord Go Version; ex: "0.27.0-gg.1" |
+| `{{ddgVersion}}` | Project Version; ex: "2.2.1" |
+| `{{apiVersion}}` | Discord API Version; ex: "9" |
+| `{{count}}` | Download Count, formatted with commas |
+| `{{countShort}}` | Download Count, shortened |
+| `{{countNoCommas}}` | Download Count, no commas |
+| `{{numServers}}` | Number of servers accessible|
+| `{{numBoundChannels}}` | Number of downloadable channels in settings |
+| `{{numBoundCategories}}` | Number of downloadable categories in settings |
+| `{{numBoundServers}}` | Number of downloadable servers in settings |
+| `{{numBoundUsers}}` | Number of downloadable users in settings |
+| `{{numAdminChannels}}` | Number of admin channels in settings |
+| `{{numAdmins}}` | Number of admins in settings |
+| `{{timeSavedShort}}` | Last download time; Format: "3:04pm" |
+| `{{timeSavedShortTZ}}` | Last download time; Format: "3:04pm MST" |
+| `{{timeSavedMid}}` | Last download time; Format: "3:04pm MST 1/2/2006" |
+| `{{timeSavedLong}}` | Last download time; Format: "3:04:05pm MST - January 2, 2006" |
+| `{{timeSavedShort24}}` | Last download time; Format: "15:04" |
+| `{{timeSavedShortTZ24}}` | Last download time; Format: "15:04 MST" |
+| `{{timeSavedMid24}}` | Last download time; Format: "15:04 MST 2/1/2006" |
+| `{{timeSavedLong24}}` | Last download time; Format: "15:04:05 MST - 2 January, 2006" |
+| `{{timeNowShort}}` | Current time; Format: "3:04pm" |
+| `{{timeNowShortTZ}}` | Current time; Format: "3:04pm MST" |
+| `{{timeNowMid}}` | Current time; Format: "3:04pm MST 1/2/2006" |
+| `{{timeNowLong}}` | Current time; Format: "3:04:05pm MST - January 2, 2006" |
+| `{{timeNowShort24}}` | Current time; Format: "15:04" |
+| `{{timeNowShortTZ24}}` | Current time; Format: "15:04 MST" |
+| `{{timeNowMid24}}` | Current time; Format: "15:04 MST 2/1/2006" |
+| `{{timeNowLong24}}` | Current time; Format: "15:04:05 MST - 2 January, 2006" |
+| `{{uptime}}` | Duration the program has been running, condensed. |
