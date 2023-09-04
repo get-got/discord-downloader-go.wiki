@@ -70,7 +70,7 @@ Intended for a genuine bot application you can just invite to your server or fri
 }
 ```
 
-### EXAMPLE: Scraping Public Servers
+### EXAMPLE: Public Servers
 
 Intended for a user account (selfbot) you can stealthily use to scrape public servers without anyone knowing.
 
