@@ -52,6 +52,8 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 6. Put your desired Discord Channel IDs into th6e `"channels"` section. [_(SEE BELOW)_](#-list-of-settings)
    - I know it can be confusing if you don't have experience with programming or JSON in general, but this was the ideal setup for extensive configuration like this. Just be careful with comma & quote placement and you should be fine. [See examples below for help.](#-settings-examples)
 
+---
+
 ## Finding Login Credentials
 
 - If using a **Bot Application,** enter the token into the `"token"` setting. Remove the lines for `"username"` and `"password"` or leave blank (`""`). **To create a Bot User,** go to [discord.com/developers/applications](https://discord.com/developers/applications) and create a `New Application`. Once created, go to `Bot` and create. The token can be found on the `Bot` page. To invite to your server(s), go to `OAuth2` and check `"bot"`, copy the url, paste into browser and follow prompts for adding to server(s).
@@ -59,6 +61,8 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 - If using a **User Account (Self-Bot) WITH 2FA (2-Factor Authentication),** enter the token into the `"token"` setting. Remove the lines for `"username"` and `"password"` or leave blank (`""`). Your account token can be found by `opening the browser console / dev tools / inspect element` > `Network` tab > `filter for "library"` and reload the page if nothing appears. Assuming there is an item that looks like the below screenshot, click it and `find "Authorization" within the "Request Headers" section` of the Headers tab. The random text is your token.
 
 <img src="https://i.imgur.com/2BdaJSH.png"> <img src="https://i.imgur.com/i9DItcH.png">
+
+---
 
 ## Setting Up Permissions in Discord
 
@@ -73,6 +77,8 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 - Go to the Discord Application management page, choose your application, go to the `Bot` category, and ensure `Message Content Intent` is enabled.
 
 <img src="https://i.imgur.com/2GcyA2B.png"/>
+
+---
 
 ## How to Find Discord IDs
 
