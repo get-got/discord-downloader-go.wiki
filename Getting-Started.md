@@ -1,4 +1,4 @@
-### ⚠️ **WARNING!**
+# ⚠️ **WARNING!**
 
 **Discord does not allow Automated User Accounts (Self-Bots/User-Bots)**
 
