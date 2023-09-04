@@ -4,7 +4,9 @@
 
 ---
 
-### EXAMPLE: BARE MINIMUM
+### EXAMPLE: Bare Minimum
+
+Minimum requirements for the bot to function. Assumes default values for everything missing.
 
 ```json
 {
@@ -26,7 +28,9 @@
 }
 ```
 
-### EXAMPLE: SERVER WITH FRIENDS
+### EXAMPLE: Server with Friends
+
+Intended for a genuine bot application you can just invite to your server or friends server to scrape media.
 
 ```json
 {
@@ -66,7 +70,9 @@
 }
 ```
 
-### EXAMPLE: SCRAPING PUBLIC SERVERS
+### EXAMPLE: Scraping Public Servers
+
+Intended for a user account (selfbot) you can stealthily use to scrape public servers without anyone knowing.
 
 ```json
 {
