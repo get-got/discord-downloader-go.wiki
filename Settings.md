@@ -332,6 +332,7 @@ Applies to `presenceLabel`, `presenceDetails`, `presenceState`, `filenameFormat`
 | `{{dgVersion}}` | Discord Go Version; ex: "0.27.0-gg.1" |
 | `{{ddgVersion}}` | Project Version; ex: "2.2.1" |
 | `{{apiVersion}}` | Discord API Version; ex: "9" |
+| `{{uptime}}` | Duration the program has been running, condensed. |
 | `{{count}}` | Download Count, formatted with commas |
 | `{{countShort}}` | Download Count, shortened |
 | `{{countNoCommas}}` | Download Count, no commas |
@@ -358,7 +359,6 @@ Applies to `presenceLabel`, `presenceDetails`, `presenceState`, `filenameFormat`
 | `{{timeNowShortTZ24}}` | Current time; Format: "15:04 MST" |
 | `{{timeNowMid24}}` | Current time; Format: "15:04 MST 2/1/2006" |
 | `{{timeNowLong24}}` | Current time; Format: "15:04:05 MST - 2 January, 2006" |
-| `{{uptime}}` | Duration the program has been running, condensed. |
 
 ### Downloaded File Data Keys
 
