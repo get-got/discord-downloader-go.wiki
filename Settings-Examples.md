@@ -28,7 +28,7 @@ Minimum requirements for the bot to function. Assumes default values for everyth
 }
 ```
 
-### EXAMPLE: Server with Friends
+### EXAMPLE: Personal Server
 
 Intended for a genuine bot application you can just invite to your server or friends server to scrape media.
 
