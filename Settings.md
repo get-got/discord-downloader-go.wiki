@@ -326,6 +326,11 @@ Some settings support an internal system that replaces specific keys with data.
 ### Generic Data Keys
 
 Applies to `presenceLabel`, `presenceDetails`, `presenceState`, `filenameFormat`, `sendFileCaption`.
+* `presenceLabel` default: `"{{timeSavedShort}} - {{countShort}} files"`
+* `presenceDetails` default: `"{{timeSavedLong}}"`
+* `presenceState` default: `"{{count}} files total"`
+* `filenameFormat` default: `"{{date}} {{file}}"`
+* `sendFileCaption` empty by default.
 
 | Key | Value |
 | --- | --- |
