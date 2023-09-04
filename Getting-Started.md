@@ -36,12 +36,6 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 
 ---
 
-## Tutorial Video (v1.6.3; Jan 2022)
-
-[![Tutorial Video](http://img.youtube.com/vi/06UUXDQ80f8/0.jpg)](http://www.youtube.com/watch?v=06UUXDQ80f8)
-
----
-
 ## Getting Started Step-by-Step
 
 1. Download & put executable within it's own folder.
@@ -51,6 +45,12 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 5. Put a Discord Channel ID for a private channel you have access to into the `"adminChannels"`. [_(SEE BELOW)_](#-list-of-settings)
 6. Put your desired Discord Channel IDs into th6e `"channels"` section. [_(SEE BELOW)_](#-list-of-settings)
    - I know it can be confusing if you don't have experience with programming or JSON in general, but this was the ideal setup for extensive configuration like this. Just be careful with comma & quote placement and you should be fine. [See examples below for help.](#-settings-examples)
+
+---
+
+## Tutorial Video (v1.6.3; Jan 2022)
+
+[![Tutorial Video](http://img.youtube.com/vi/06UUXDQ80f8/0.jpg)](http://www.youtube.com/watch?v=06UUXDQ80f8)
 
 ---
 
