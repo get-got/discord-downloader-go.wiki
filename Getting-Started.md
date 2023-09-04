@@ -70,9 +70,6 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 
 ### How to Find Discord IDs
 
-- **_Use the info command!_**
-- **Discord Developer Mode:** Enable `Developer Mode` in Discord settings under `Appearance`.
-- **Finding Channel ID:** _Enable Discord Developer Mode (see above),_ right click on the channel and `Copy ID`.
-- **Finding User ID:** _Enable Discord Developer Mode (see above),_ right click on the user and `Copy ID`.
-- **Finding Emoji ID:** _Enable Discord Developer Mode (see above),_ right click on the emoji and `Copy ID`.
-- **Finding DM/PM ID:** Inspect Element on the DM icon for the desired user. Look for `href="/channels/@me/CHANNEL_ID_HERE"`. Using this ID in place of a normal channel ID should work perfectly fine.
+**ENABLE DISCORD DEVELOPER MODE** - _Discord User Settings > App Settings > Advanced > Developer Mode_
+
+You should now be able to right click on anything and copy the Discord ID!
