@@ -11,8 +11,8 @@
         "email": "YOUR_USER_EMAIL_NO_2FA",        // user without 2FA.
         "password": "YOUR_USER_PASSWORD_NO_2FA",  // user without 2FA.
         "twitterEnabled": true,         // Toggle Twitter / X authentication, enabled by default.
-        "twitterUsername": "",          // Twitter / X Account, not required but can be used for scraping private accounts.
-        "twitterPassword": "",          // Twitter / X Account, not required but can be used for scraping private accounts.
+        "twitterUsername": "",          // Twitter / X Account, required to fetch tweet media.
+        "twitterPassword": "",          // Twitter / X Account, required to fetch tweet media.
         "twitterProxy": "",                 // OPTIONAL - Connect to Twitter / X via Proxy; Supports HTTP(s) and SOCKS5.
         "instagramEnabled": true,       // Toggle Instagram authentication, enabled by default.
         "instagramUsername": "",        // Instagram Account, captcha required at some point(s).
