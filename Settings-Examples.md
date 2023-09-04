@@ -107,3 +107,86 @@ Intended for a user account (selfbot) you can stealthily use to scrape public se
     ]
 }
 ```
+
+### EXAMPLE: Binding to Categories, Servers, Users
+
+```json
+{
+    "credentials": {
+        "token": "YOUR_USER_OR_BOT_TOKEN",
+        "email": "YOUR_USER_EMAIL_NO_2FA",
+        "password": "YOUR_USER_PASSWORD_NO_2FA"
+    },
+
+    "admins": [ "YOUR_DISCORD_USER_ID" ],
+    "adminChannels": [{ "channel": "DISCORD_CHANNEL_ID_FOR_COMMANDS" }],
+
+    "categories": [
+        {
+            "category": "SOURCE_DISCORD_CATEGORY_ID",
+            "destination": "files/example-folder"
+        }
+    ],
+    "servers": [
+        {
+            "server": "SOURCE_DISCORD_SERVER_ID",
+            "destination": "files/example-folder-2"
+        }
+    ],
+    "users": [
+        {
+            "user": "SOURCE_DISCORD_USER_ID",
+            "destination": "files/example-folder-3"
+        }
+    ]
+}
+```
+
+### EXAMPLE: Multi-Channel / Multi-Category / Multi-Server / Multi-User 
+
+Assigning one configuration to multiple channels, categories, servers, and/or users.
+
+```json
+{
+    "credentials": {
+        "token": "YOUR_USER_OR_BOT_TOKEN",
+        "email": "YOUR_USER_EMAIL_NO_2FA",
+        "password": "YOUR_USER_PASSWORD_NO_2FA"
+    },
+
+    "admins": [ "YOUR_DISCORD_USER_ID" ],
+    "adminChannels": [{ "channel": "DISCORD_CHANNEL_ID_FOR_COMMANDS" }],
+
+    "channels": [
+        {
+            // Simply swap "channel" for "channels" and use an array of strings instead of one single string.
+            "channels": [ "SOURCE_DISCORD_CHAN_ID_1", "SOURCE_DISCORD_CHAN_ID_2", "SOURCE_DISCORD_CHAN_ID_3" ],
+            "destination": "files/example-folder"
+        }
+    ],
+
+    "categories": [
+        {
+            // Simply swap "category" for "categories" and use an array of strings instead of one single string.
+            "categories": [ "SOURCE_DISCORD_CAT_ID_1", "SOURCE_DISCORD_CAT_ID_2", "SOURCE_DISCORD_CAT_ID_3" ],
+            "destination": "files/example-folder"
+        }
+    ],
+
+    "servers": [
+        {
+            // Simply swap "server" for "servers" and use an array of strings instead of one single string.
+            "servers": [ "SOURCE_DISCORD_SERV_ID_1", "SOURCE_DISCORD_SERV_ID_2", "SOURCE_DISCORD_SERV_ID_3" ],
+            "destination": "files/example-folder"
+        }
+    ],
+
+    "users": [
+        {
+            // Simply swap "user" for "users" and use an array of strings instead of one single string.
+            "users": [ "SOURCE_DISCORD_USER_ID_1", "SOURCE_DISCORD_USER_ID_2", "SOURCE_DISCORD_USER_ID_3" ],
+            "destination": "files/example-folder"
+        }
+    ]
+}
+```
