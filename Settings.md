@@ -323,6 +323,10 @@ If you are using `.json`/`.jsonc`, the bot will convert to YAML and store in `ca
 
 Some settings support an internal system that replaces specific keys with data.
 
+### Generic Data Keys
+
+Applies to `presenceLabel`, `presenceDetails`, `presenceState`, `filenameFormat`, `sendFileCaption`.
+
 | Key | Value |
 | --- | --- |
 | `{{dgVersion}}` | Discord Go Version; ex: "0.27.0-gg.1" |
@@ -355,3 +359,40 @@ Some settings support an internal system that replaces specific keys with data.
 | `{{timeNowMid24}}` | Current time; Format: "15:04 MST 2/1/2006" |
 | `{{timeNowLong24}}` | Current time; Format: "15:04:05 MST - 2 January, 2006" |
 | `{{uptime}}` | Duration the program has been running, condensed. |
+
+### Downloaded File Data Keys
+
+Applies only to `filenameFormat` (default `"{{date}} {{file}}"`).
+
+| Key | Value |
+| --- | --- |
+| `{{date}}` | Date of message, following `filenameDateFormat` |
+| `{{file}}` | Original Filename |
+| `{{fileType}}` | File extension |
+| `{{fileSize}}` | Filesize |
+| `{{messageID}}` | Discord Source Message ID |
+| `{{userID}}` | Discord Source Message Author User ID |
+| `{{username}}` | Discord Source Message Author Username |
+| `{{channelID}}` | Discord Source Message Channel ID |
+| `{{channelName}}` | Discord Source Message Channel Name |
+| `{{categoryID}}` | Discord Source Message Category ID |
+| `{{categoryName}}` | Discord Source Message Category Name |
+| `{{serverID}}` | Discord Source Message Server ID |
+| `{{serverName}}` | Discord Source Message Server Name |
+| `{{message}}` | Discord Source Message Content |
+| `{{downloadTime}}` | Time of download; shorthand |
+| `{{downloadTimeLong}}` | Time of download; extended |
+| `{{url}}` | Download URL |
+| `{{domain}}` | Download URL Domain |
+| `{{nanoID}}` | Randomly generated tiny ID |
+| `{{shortID}}` | Randomly generated short ID |
+
+### Send File to Channel(s) Data Keys
+
+Applies only to `sendFileCaption` (none by default) for use with `sendFileToChannel`/`sendFileToChannels`.
+
+| Key | Value |
+| --- | --- |
+| `{{channelID}}` | Discord Source Message Channel ID |
+| `{{channelName}}` | Discord Source Message Channel Name |
+| `{{serverID}}` | Discord Source Message Server ID |
