@@ -137,6 +137,13 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
     "presenceDetails": "{{timeSavedLong}}",       // user accounts only - "3:04:05pm MST - January 2, 2006" by default.
     "presenceDetails": "{{count}} files total",   // user accounts only.
 
+    "emojisServers": [ "123" ],                   // List of servers to download emojis from upon launch.
+    "emojisFilenameFormat": "{{ID}} {{name}}",    // These are currently the only data keys for this.
+    "emojisDestination": "X:/emojis",             // Sets destination. If this is not included, defaults to bot subfolder "emojis".
+    "stickersServers": [ "123" ],                 // List of servers to download stickers from upon launch.
+    "stickersFilenameFormat": "{{ID}} {{name}}",  // These are currently the only data keys for this.
+    "stickersDestination": "X:/emojis",           // Sets destination. If this is not included, defaults to bot subfolder "stickers".
+
     "reactWhenDownloaded": false,           // react to messages downloaded from.
     "reactWhenDownloadedEmoji": "",         // specify emoji for reactions, random otherwise.
     "reactWhenDownloadedHistory": false,    // react to messages downloaded from in history jobs.
@@ -153,23 +160,15 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
     "historyRequestCount": 100,     // amount of messages to request per batch when processing history. 100 default, 100 max.
     "historyRequestDelay": 0,       // delay by seconds for history batch requests (each message batch)
 
-    "delayHandling": 0,         // delay link handling by milliseconds for live messages
-    "delayHandlingHistory": 0,  // delay link handling by milliseconds for history messages
-    "divideByYear": false,
-    "divideByMonth": false,
-    "divideByDay": false,
-    "divideByHour": false,
-    "divideByServer": false,
-    "divideByChannel": false,
-    "divideByUser": false,
-    "divideByType": true, // images/videos/audio/text/other.
-    "divideFoldersUseID": false, // use Discord IDs rather than user/server/channel names.
+    "subfolders": ["{{fileType}}"],
     "saveImages": true,
     "saveVideos": true,
     "saveAudioFiles": true,
     "saveTextFiles": false,
     "saveOtherFiles": false,
     "savePossibleDuplicates": false, // save if exact filename already exists.
+    "delayHandling": 0,         // delay link handling by milliseconds for live messages
+    "delayHandlingHistory": 0,  // delay link handling by milliseconds for history messages
 
     "filters": {
       // when "allowed" options are enabled, nothing is allowed unless it meets their criteria.
@@ -273,23 +272,15 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
             "sendAutoHistoryStatus": false,
             "sendHistoryStatus": true,
 
-            "delayHandling": 0,
-            "delayHandlingHistory": 0,
-            "divideByYear": false,
-            "divideByMonth": false,
-            "divideByDay": false,
-            "divideByHour": false,
-            "divideByServer": false,
-            "divideByChannel": false,
-            "divideByUser": false,
-            "divideByType": true,
-            "divideFoldersUseID": false,
+            "subfolders": ["{{fileType}}"],
             "saveImages": true,
             "saveVideos": true,
             "saveAudioFiles": true,
             "saveTextFiles": false,
             "saveOtherFiles": false,
             "savePossibleDuplicates": false,
+            "delayHandling": 0,
+            "delayHandlingHistory": 0,
 
             "filters": {
                 "blockedPhrases": [ "" ],
