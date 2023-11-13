@@ -426,3 +426,25 @@ Applies only to `sendFileCaption` (none by default) for use with `sendFileToChan
 | `{{channelID}}` | Discord Source Message Channel ID |
 | `{{channelName}}` | Discord Source Message Channel Name |
 | `{{serverID}}` | Discord Source Message Server ID |
+
+### subfolder Data Keys
+
+Applies to "subfolders" setting globally and per-source. This option does not accept the other data keys.
+
+| Key | Value |
+| --- | --- |
+| `{{serverID}}` | Discord Source Message Channel ID |
+| `{{serverName}}` | Discord Source Message Channel Name |
+| `{{categoryID}}` | Discord Source Message Category ID |
+| `{{categoryName}}` | Discord Source Message Category Name |
+| `{{channelID}}` | Discord Source Message Channel ID |
+| `{{channelName}}` | Discord Source Message Channel Name |
+| `{{userID}}` | ID of Discord user who sent the message |
+| `{{userName}}` | Username of Discord user who sent the message |
+| `{{message}}` | Discord Source Message Content |
+| `{{messageID}}` | Discord Source Message ID |
+| `{{fileType}}` | File type grouping; "images", "videos", "applications", etc |
+| `{{year}}` | Year message was sent (2016+) |
+| `{{monthNum}}` | Month of year message was sent (1-12) |
+| `{{dayOfMonth}}` | Day of month message was sent (1-31) |
+| `{{hour}}` | Hour of day message was sent (0-23) |
