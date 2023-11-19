@@ -208,8 +208,8 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
         "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
         "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-        "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
-        "lineSuffix": "",
+        "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+        "suffix": "",
 
         "filterDuplicates": false,
         
@@ -222,8 +222,8 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
         "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
         "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-        "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
-        "lineSuffix": "",
+        "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+        "suffix": "",
 
         "filterDuplicates": false
     },
@@ -332,8 +332,8 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
                 "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
                 "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-                "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
-                "lineSuffix": "",
+                "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "suffix": "",
 
                 "filterDuplicates": false,
                 
@@ -346,8 +346,8 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
                 "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
                 "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-                "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
-                "lineSuffix": "",
+                "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "suffix": "",
 
                 "filterDuplicates": false
             }
