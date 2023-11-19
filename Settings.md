@@ -451,7 +451,7 @@ Applies to `subfolders` setting globally and per-source. This option does not ac
 
 ### logLinks & logMessages Data Keys
 
-Applies to `subfolders` and `filenameFormat` **WITHIN** `logLinks` and `logMessages`, globally and per-source.
+Applies to `subfolders`, `filenameFormat`, `linePrefix`, `lineSuffix` **WITHIN** `logLinks` and `logMessages`, globally and per-source.
 
 | Key | Value |
 | --- | --- |
