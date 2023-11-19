@@ -429,7 +429,7 @@ Applies only to `sendFileCaption` (none by default) for use with `sendFileToChan
 
 ### subfolder Data Keys
 
-Applies to "subfolders" setting globally and per-source. This option does not accept the other data keys.
+Applies to `subfolders` setting globally and per-source. This option does not accept the other data keys.
 
 | Key | Value |
 | --- | --- |
@@ -448,3 +448,39 @@ Applies to "subfolders" setting globally and per-source. This option does not ac
 | `{{monthNum}}` | Month of year message was sent (1-12) |
 | `{{dayOfMonth}}` | Day of month message was sent (1-31) |
 | `{{hour}}` | Hour of day message was sent (0-23) |
+
+### logLinks & logMessages Data Keys
+
+Applies to `subfolders` and `filenameFormat` **WITHIN** `logLinks` and `logMessages`, globally and per-source.
+
+| Key | Value |
+| --- | --- |
+| `{{year}}` | Year message was sent (2016+) |
+| `{{monthNum}}` | Month of year message was sent (1-12) |
+| `{{dayOfMonth}}` | Day of month message was sent (1-31) |
+| `{{hour}}` | Hour of day message was sent (0-23) |
+| `{{minute}}` | Minute of hour message was sent (0-59) |
+| `{{second}}` | Second of minute message was sent (0-59) |
+| `{{timestamp}}` | Message timestamp, "2006-01-02 15-04-05" format |
+| `{{timestampYYYYMMDD}}` | Message timestamp, "2006-01-02" format |
+| `{{timestampHHMMSS}}` | Message timestamp, "15-04-05" format |
+| `{{messageID}}` | Discord Source Message ID |
+| `{{channelID}}` | Discord Source Message Channel ID |
+| `{{serverID}}` | Discord Source Message Server ID |
+| `{{userID}}` | ID of Discord user who sent the message |
+| `{{username}}` | Username of Discord user who sent the message |
+| `{{userDisc}}` | User discriminator number of Discord user who sent the message |
+| `{{channelName}}` | Discord Source Message Channel Name |
+| `{{channelTopic}}` | Discord Source Message Channel Topic |
+| `{{categoryID}}` | Discord Source Message Category ID |
+| `{{categoryName}}` | Discord Source Message Category Name |
+| `{{threadID}}` | Discord Source Message Thread ID (if thread) |
+| `{{threadName}}` | Discord Source Message Thread Name (if thread) |
+| `{{threadTopic}}` | Discord Source Message Thread Topic (if thread) |
+| `{{forumID}}` | Discord Source Message Forum ID (if forum) |
+| `{{forumName}}` | Discord Source Message Forum Name (if forum) |
+| `{{downloadStatus}}` | [logLinks ONLY] Short Status of Download |
+| `{{downloadStatusLong}}` | [logLinks ONLY] Long Status of Download |
+| `{{downloadFilename}}` | [logLinks ONLY] Filename of Download |
+| `{{downloadExt}}` | [logLinks ONLY] File Extension of Download |
+| `{{downloadPath}}` | [logLinks ONLY] Save Path for Download |
