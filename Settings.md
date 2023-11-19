@@ -203,6 +203,31 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
     // if score is lower than your threshold, the image will be skipped.
     "duploThreshold": 0,
 
+    "logLinks": {
+        "destination": "",
+        "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
+        "filenameFormat": "{{serverName}} - {{channelName}}.txt",
+
+        "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+        "lineSuffix": "",
+
+        "filterDuplicates": false,
+        
+        "logDownloads": true,
+        "logFailures": true
+    },
+
+    "logMessages": {
+        "destination": "",
+        "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
+        "filenameFormat": "{{serverName}} - {{channelName}}.txt",
+
+        "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+        "lineSuffix": "",
+
+        "filterDuplicates": false
+    },
+
     "all": {
         "destination": "FOLLOW_CHANNELS_BELOW_FOR_REST"
     },
@@ -304,34 +329,27 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
 
             "logLinks": {
                 "destination": "",
-                "destinationIsFolder": false,
+                "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
+                "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-                "divideLogsByServer": true,
-                "divideLogsByChannel": true,
-                "divideLogsByUser": false,
-                "divideLogsByStatus": false,
-                
-                "logDownloads": true,
-                "logFailures": true,
+                "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "lineSuffix": "",
 
                 "filterDuplicates": false,
-                "prefix": "",
-                "suffix": "",
-                "userData": false
+                
+                "logDownloads": true,
+                "logFailures": true
             },
 
             "logMessages": {
                 "destination": "",
-                "destinationIsFolder": false,
+                "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
+                "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-                "divideLogsByServer": true,
-                "divideLogsByChannel": true,
-                "divideLogsByUser": false,
+                "linePrefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "lineSuffix": "",
 
-                "filterDuplicates": false,
-                "prefix": "",
-                "suffix": "",
-                "userData": false
+                "filterDuplicates": false
             }
 
         }
