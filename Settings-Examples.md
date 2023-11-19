@@ -316,10 +316,10 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": false,
 
-            "divideByServer": true,
-            "divideByChannel": true,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}",
+                "{{channelName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -341,10 +341,9 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": true,
 
-            "divideByServer": true,
-            "divideByChannel": false,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -365,10 +364,9 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": false,
 
-            "divideByServer": true,
-            "divideByChannel": false,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -390,10 +388,10 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": false,
 
-            "divideByServer": true,
-            "divideByChannel": true,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}",
+                "{{channelName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -415,10 +413,10 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": false,
 
-            "divideByServer": true,
-            "divideByChannel": true,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}",
+                "{{channelName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -440,10 +438,10 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": false,
 
-            "divideByServer": true,
-            "divideByChannel": true,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}",
+                "{{channelName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -462,10 +460,9 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": true,
 
-            "divideByServer": true,
-            "divideByChannel": false,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -492,10 +489,10 @@ A modified version of my personal live instance for servers with friends using a
             "presenceEnabled": true,
             "reactWhenDownloaded": false,
 
-            "divideByServer": true,
-            "divideByChannel": true,
-            "divideByUser": false,
-            "divideByType": false,
+            "subfolders": [
+                "{{serverName}}",
+                "{{channelName}}"
+            ],
 
             "saveImages": true,
             "saveVideos": true,
@@ -583,11 +580,10 @@ A modified version of my personal live instance for scraping public servers usin
 
             "presenceEnabled": false,
             "reactWhenDownloaded": false,
-            
-            "divideByServer": true,
-            "divideByChannel": false,
-            "divideByUser": false,
-            "divideByType": false
+
+            "subfolders": [
+                "{{serverName}}"
+            ],
         },
         {
             "channels": [
@@ -602,11 +598,10 @@ A modified version of my personal live instance for scraping public servers usin
 
             "presenceEnabled": false,
             "reactWhenDownloaded": false,
-            
-            "divideByServer": true,
-            "divideByChannel": false,
-            "divideByUser": false,
-            "divideByType": false
+
+            "subfolders": [
+                "{{serverName}}"
+            ],
         }
     ]
 }
@@ -661,15 +656,8 @@ reactWhenDownloaded: false
 reactWhenDownloadedHistory: false
 historyMaxJobs: 3
 sendHistoryStatus: true
-divideByYear: false
-divideByMonth: false
-divideByDay: false
-divideByHour: false
-divideByServer: false
-divideByChannel: false
-divideByUser: false
-divideByType: true
-divideFoldersUseID: false
+subfolders:
+    - "{{fileType}}"
 saveImages: true
 saveVideos: true
 saveAudioFiles: true
