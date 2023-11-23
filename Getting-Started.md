@@ -48,17 +48,14 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 
 ---
 
-## Tutorial Video (v1.6.3; Jan 2022)
+## Finding Login Credentials (updated Nov 2023)
 
-[![Tutorial Video](http://img.youtube.com/vi/06UUXDQ80f8/0.jpg)](http://www.youtube.com/watch?v=06UUXDQ80f8)
-
+- If using a **DISCORD BOT APPLICATION ...** enter the token into the `"token"` setting. Remove the lines for `"username"` and `"password"` or leave blank (`""`). **To create a Bot User,** go to [discord.com/developers/applications](https://discord.com/developers/applications) and create a `New Application`. Once created, go to `Bot` and create. The token can be found on the `Bot` page. To invite to your server(s), go to `OAuth2` and check `"bot"`, copy the url, paste into browser and follow prompts for adding to server(s).
 ---
-
-## Finding Login Credentials
-
-- If using a **Bot Application,** enter the token into the `"token"` setting. Remove the lines for `"username"` and `"password"` or leave blank (`""`). **To create a Bot User,** go to [discord.com/developers/applications](https://discord.com/developers/applications) and create a `New Application`. Once created, go to `Bot` and create. The token can be found on the `Bot` page. To invite to your server(s), go to `OAuth2` and check `"bot"`, copy the url, paste into browser and follow prompts for adding to server(s).
-- If using a **User Account (Self-Bot) WITHOUT 2FA (2-Factor Authentication),** fill out the `"username"` and `"password"` settings. Remove the line for `"token"` or leave blank (`""`).
-- If using a **User Account (Self-Bot) WITH 2FA (2-Factor Authentication),** enter the token into the `"token"` setting. Remove the lines for `"username"` and `"password"` or leave blank (`""`). Your account token can be found by `opening the browser console / dev tools / inspect element` > `Network` tab > `filter for "library"` and reload the page if nothing appears. Assuming there is an item that looks like the below screenshot, click it and `find "Authorization" within the "Request Headers" section` of the Headers tab. The random text is your token.
+- If using a **DISCORD USER ACCOUNT (Self-Bot) WITHOUT 2-FACTOR AUTHENTICATION ...** fill out the `"username"` and `"password"` settings. Remove the line for `"token"` or leave blank (`""`).
+---
+- If using a **DISCORD USER ACCOUNT (Self-Bot) WITH 2-FACTOR AUTHENTICATION ...** enter the token into the `"token"` setting. Remove the lines for `"username"` and `"password"` or leave blank (`""`). Your account token can be found by `opening the browser console / dev tools / inspect element` > `Network` tab > `filter for "country-code"` and reload the page if nothing appears. Assuming there is an item that looks like the below screenshot, click it and `find "Authorization" within the "Request Headers" section` of the Headers tab. The random text is your token. It will often start with "Nz".
+> If this returns nothing, there are many other files in the Network tab containing the token. Filter the Request Headers for "Nz" and look through different discord.com files in the Network list.
 
 <img src="https://i.imgur.com/2BdaJSH.png"> <img src="https://i.imgur.com/i9DItcH.png">
 
@@ -78,10 +75,19 @@ _Confused? Try looking at [the step-by-step list.](#getting-started-step-by-step
 
 <img src="https://i.imgur.com/2GcyA2B.png"/>
 
+
+> You should also enable `Presence Intent` and `Server Member Intent` to ensure full functionality, but the bot will not function properly whatsoever without `Message Content Intent` enabled.
+
 ---
 
 ## How to Find Discord IDs
 
 **ENABLE DISCORD DEVELOPER MODE** - _Discord User Settings > App Settings > Advanced > Developer Mode_
 
-You should now be able to right click on anything and copy the Discord ID!
+You should now be able to **right click** on anything and copy the Discord ID!
+
+---
+
+## Tutorial Video (v1.6.3; Jan 2022)
+
+[![Tutorial Video](http://img.youtube.com/vi/06UUXDQ80f8/0.jpg)](http://www.youtube.com/watch?v=06UUXDQ80f8)
