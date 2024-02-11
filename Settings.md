@@ -55,6 +55,7 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
         "instagramEnabled": true,       // Toggle Instagram authentication, enabled by default.
         "instagramUsername": "",        // Instagram Account, captcha required at some point(s).
         "instagramPassword": "",        // Instagram Account, captcha required at some point(s).
+        "instagramTOTP": "",            // Instagram Account, TOTP seed for 2FA code generation.
         "instagramProxy": "",               // OPTIONAL - Connect to Instagram via Proxy; Supports HTTP(s) and SOCKS5.
         "instagramProxyInsecure": false,    // OPTIONAL - Define if proxy is insecure connection.
         "instagramProxyForceHTTP2": false,  // OPTIONAL - Define if proxy client should force HTTP2.
@@ -127,8 +128,10 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
     "sendFileDirectly": true,     // Send direct file as attachment or embed in message.
     "sendFileCaption": "",        // Caption to accompany media.
 
-    "filenameDateFormat": "2006-01-02_15-04-05",  // Format for {{date}}.
-    "filenameFormat": "{{date}} {{file}}", // Default would be "2020-01-02_03-04-05 original_filename.png"
+    "filenameDateFormat": "2006-01-02_15-04-05",    // Format for {{date}}.
+    "filenameFormat": "{{date}} {{file}}",          // Default would be "2020-01-02_03-04-05 original_filename.png"
+    "filepathNormalizeText": false,                 // Normalize diacritics (letter-like symbols/font-characters) to their standard equivalents.
+    "filepathStripSymbols": false,                  // Strip symbols.
 
     "presenceEnabled": true,    // Display Discord presence
     "presenceStatus": "idle", // "online" or "idle" or "dnd" or "invisible".
@@ -271,6 +274,7 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
             "enabled": true,
             "save": true,
             "allowCommands": true,
+            "commandPrefix": "ddg ",    // override the global default.
             "scanEdits": true,
             "ignoreBots": true,
 
@@ -282,6 +286,8 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
 
             "filenameDateFormat": "2006-01-02_15-04-05",
             "filenameFormat": "{{date}} {{file}}",
+            "filepathNormalizeText": false,                 // Normalize diacritics (letter-like symbols/font-characters) to their standard equivalents.
+            "filepathStripSymbols": false,                  // Strip symbols.
 
             "presenceEnabled": true,
             "reactWhenDownloaded": false,
@@ -331,8 +337,11 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
                 "destination": "",
                 "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
                 "filenameFormat": "{{serverName}} - {{channelName}}.txt",
+                "filepathNormalizeText": false, // Normalize diacritics (letter-like symbols/font-characters) to their standard equivalents.
+                "filepathStripSymbols": false,  // Strip symbols.
 
                 "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "content": "{{link}}", // also accepts {{msgContent}} and {{embedDesc}} for logging the related message upon download.
                 "suffix": "",
 
                 "filterDuplicates": false,
@@ -345,8 +354,11 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
                 "destination": "",
                 "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
                 "filenameFormat": "{{serverName}} - {{channelName}}.txt",
+                "filepathNormalizeText": false, // Normalize diacritics (letter-like symbols/font-characters) to their standard equivalents.
+                "filepathStripSymbols": false,  // Strip symbols.
 
                 "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "content": "{{message}}", // currently only accepts {{message}}
                 "suffix": "",
 
                 "filterDuplicates": false
@@ -417,6 +429,7 @@ Applies only to `filenameFormat` (default `"{{date}} {{file}}"`).
 | `{{fileType}}` | File extension |
 | `{{fileSize}}` | Filesize |
 | `{{messageID}}` | Discord Source Message ID |
+| `{{attachmentID}}` | Discord Source Message - File Attachment ID |
 | `{{userID}}` | Discord Source Message Author User ID |
 | `{{username}}` | Discord Source Message Author Username |
 | `{{channelID}}` | Discord Source Message Channel ID |
