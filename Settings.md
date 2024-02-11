@@ -458,7 +458,7 @@ Applies to `subfolders` setting globally and per-source. This option does not ac
 | `{{channelID}}` | Discord Source Message Channel ID |
 | `{{channelName}}` | Discord Source Message Channel Name |
 | `{{userID}}` | ID of Discord user who sent the message |
-| `{{userName}}` | Username of Discord user who sent the message |
+| `{{username}}` | Username of Discord user who sent the message |
 | `{{message}}` | Discord Source Message Content |
 | `{{messageID}}` | Discord Source Message ID |
 | `{{fileType}}` | File type grouping; "images", "videos", "applications", etc |
