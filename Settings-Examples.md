@@ -583,7 +583,7 @@ A modified version of my personal live instance for scraping public servers usin
 
             "subfolders": [
                 "{{serverName}}"
-            ],
+            ]
         },
         {
             "channels": [
@@ -601,7 +601,7 @@ A modified version of my personal live instance for scraping public servers usin
 
             "subfolders": [
                 "{{serverName}}"
-            ],
+            ]
         }
     ]
 }
