@@ -211,7 +211,7 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
         "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
         "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-        "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+        "prefix": "[{{serverName}} / {{channelName}}] {{username}} @ {{timestamp}}: ",
         "suffix": "",
 
         "filterDuplicates": false,
@@ -225,7 +225,7 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
         "subfolders": [ "{{year}}-{{monthNum}}-{{dayOfMonth}}" ],
         "filenameFormat": "{{serverName}} - {{channelName}}.txt",
 
-        "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+        "prefix": "[{{serverName}} / {{channelName}}] {{username}} @ {{timestamp}}: ",
         "suffix": "",
 
         "filterDuplicates": false
@@ -340,7 +340,7 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
                 "filepathNormalizeText": false, // Normalize diacritics (letter-like symbols/font-characters) to their standard equivalents.
                 "filepathStripSymbols": false,  // Strip symbols.
 
-                "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "prefix": "[{{serverName}} / {{channelName}}] {{username}} @ {{timestamp}}: ",
                 "content": "{{link}}", // also accepts {{msgContent}} and {{embedDesc}} for logging the related message upon download.
                 "suffix": "",
 
@@ -357,7 +357,7 @@ Most settings that pertain to sources (channels, servers, etc) will have 2 varia
                 "filepathNormalizeText": false, // Normalize diacritics (letter-like symbols/font-characters) to their standard equivalents.
                 "filepathStripSymbols": false,  // Strip symbols.
 
-                "prefix": "[{{serverName}} / {{channelName}}] \"{{username}}\" @ {{timestamp}}: ",
+                "prefix": "[{{serverName}} / {{channelName}}] {{username}} @ {{timestamp}}: ",
                 "content": "{{message}}", // currently only accepts {{message}}
                 "suffix": "",
 
